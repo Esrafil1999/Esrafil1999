@@ -1,31 +1,112 @@
-# Md Esrafil Hossen
+![Banner](cyber-banner.png)
 
-Founder & CEO, **Synvora IT** — Dhaka, Bangladesh.
-We build websites, software, and booking systems, and help businesses grow
-with digital marketing, SEO, and cybersecurity.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF007F&center=true&vCenter=true&width=600&lines=Founder+%26+CEO%2C+Synvora+IT;Cybersecurity+Specialist;Ethical+Hacker+%7C+Penetration+Tester;Building+Secure+Digital+Products)](https://git.io/typing-svg)
 
-- 🌐 [synvorait.com](https://synvorait.com)
-- ✉️ contact@synvorait.com
+![CYBERSECURITY](https://img.shields.io/badge/-CYBERSECURITY-blue?style=for-the-badge)
+![ETHICAL HACKING](https://img.shields.io/badge/-ETHICAL%20HACKING-red?style=for-the-badge)
+![PENETRATION TESTING](https://img.shields.io/badge/-PENETRATION%20TESTING-purple?style=for-the-badge)
+![WEB DEVELOPMENT](https://img.shields.io/badge/-WEB%20DEVELOPMENT-green?style=for-the-badge)
+![FOUNDER & CEO](https://img.shields.io/badge/-FOUNDER%20%26%20CEO-orange?style=for-the-badge)
 
-## What we build
+## 💫 About Me
 
-- **Web & software** — business websites, e-commerce, booking systems,
-  custom software
-- **Digital marketing & SEO** — including local and AI-search visibility
-- **Cybersecurity** — audits, penetration testing, vulnerability assessment
-- **Video editing**
+I'm the Founder & CEO of **Synvora IT**, a Dhaka-based software and cybersecurity company. I'm a cybersecurity specialist who loves finding vulnerabilities — and building the secure products that fix them. From penetration testing to booking systems, I help businesses grow safely online.
 
-## Live demos
+🔐 **Cybersecurity Professional** with experience in:
 
-- [Plan My Trip — Tour Booking Demo](https://esrafil1999.github.io/plan-my-trip-booking-demo/)
-  — tour packages with prices, direct online booking, advance payment
-- [Restaurant Management Software Demo](https://esrafil1999.github.io/restaurant-management-software-demo/)
-  — offline POS billing, warehouse & stock, supplier ledger, analytics & P&L
-- [Resort Booking Demo](https://esrafil1999.github.io/balishira-booking-demo/)
-  — room selection, dates, guests, WhatsApp confirmation
-- [SYNVORA OS](https://github.com/Esrafil1999/synvora-os)
-  — all-in-one business & social commerce platform (Next.js + Django)
+- Threat Detection & Response
+- Ethical Hacking & Penetration Testing
+- Vulnerability Assessment & Management
+- Network Security (CCNA) & System Hardening
+- Security Audits & Remediation
 
-## Cybersecurity
+🧰 **Tools of the Trade**:
 
-CEH · Google Cybersecurity Professional · CCNA · MTCNA
+- Wireshark, Burp Suite, Metasploit
+- Nmap, Aircrack-ng, John the Ripper
+- Nessus, Snort, Hydra, Crunch
+- Kali Linux, Arch Linux, Parrot OS, ReMnux, Raspberry Pi
+- OWASP ZAP, Custom Security Scripts & Tools
+
+🎓 **Certifications**:
+
+- CEH (Certified Ethical Hacker) — 2025
+- Google Cybersecurity Professional — 2026
+- CCNA & MTCNA — 2026
+
+💻 **What I Build** (Synvora IT):
+
+- Business Websites, E-commerce & Booking Systems
+- Custom Software & Offline POS Systems
+- SEO, AI Search & Digital Marketing
+- Cybersecurity Audits & Video Editing
+
+> "Building secure digital products for businesses worldwide."
+
+## 🐍 My Contributions 🐍
+
+![Snake](https://github.com/Esrafil1999/Esrafil1999/blob/output/github-contribution-grid-snake.gif)
+
+## 🌐 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-esrafil-hossen-987123654bd/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@synvorait.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/synvorait/)
+[![Website](https://img.shields.io/badge/Website-synvorait.com-00A5B5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://synvorait.com)
+
+## 💻 Languages & Tools
+
+### 🔐 Cybersecurity Tools
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-E34F26?style=for-the-badge&logo=metasploit&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-F66333?style=for-the-badge&logo=burp-suite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![John the Ripper](https://img.shields.io/badge/John_the_Ripper-2C3E50?style=for-the-badge&logo=john-the-ripper&logoColor=white)
+![Aircrack-ng](https://img.shields.io/badge/Aircrack--ng-6200EA?style=for-the-badge&logo=aircrack-ng&logoColor=white)
+![Nessus](https://img.shields.io/badge/Nessus-00A5B5?style=for-the-badge)
+![Snort](https://img.shields.io/badge/Snort-8A2BE2?style=for-the-badge)
+![Hydra](https://img.shields.io/badge/Hydra-DC143C?style=for-the-badge)
+
+### Programming & Scripting
+
+![Skills](https://skillicons.dev/icons?i=py,bash,js,html,css)
+
+Python & Bash for security scripting; HTML, CSS & JavaScript basics for web.
+
+### DevOps & Cloud
+
+![Skills](https://skillicons.dev/icons?i=git,github,docker)
+
+Docker for security labs & testing; Git & GitHub for version control.
+
+### Other Tools
+
+![Skills](https://skillicons.dev/icons?i=vscode,linux,raspberrypi)
+
+## 🚀 Live Demos
+
+- [Plan My Trip — Tour Booking Demo](https://esrafil1999.github.io/plan-my-trip-booking-demo/) — tour packages with prices, direct online booking, advance payment
+- [Restaurant Management Software Demo](https://esrafil1999.github.io/restaurant-management-software-demo/) — offline POS billing, warehouse & stock, supplier ledger, analytics & P&L
+- [Resort Booking Demo](https://esrafil1999.github.io/balishira-booking-demo/) — room selection, dates, guests, WhatsApp confirmation
+- [SYNVORA OS](https://github.com/Esrafil1999/synvora-os) — all-in-one business & social commerce platform (Next.js + Django)
+
+## 📊 GitHub Stats
+
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Esrafil1999&theme=radical)
+
+![Stats](https://github-readme-stats.vercel.app/api?username=Esrafil1999&theme=radical&hide_border=true&include_all_commits=true&count_private=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Esrafil1999&theme=radical&hide_border=true&layout=compact)
+
+## 🏆 GitHub Trophies
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=Esrafil1999&theme=radical&no-frame=true&no-bg=false&margin-w=4)
+
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+![Streak](https://nirzak-streak-stats.vercel.app/?user=Esrafil1999&theme=radical&hide_border=true)
+
+### ✨ Thanks for visiting! ✨
+
+![Counter](https://profile-counter.glitch.me/Esrafil1999/count.svg)
