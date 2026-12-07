@@ -1,4 +1,10 @@
-![Banner](cyber-banner.png)
+<div align="center">
+  <img src="cyber-banner.png" alt="Md Esrafil Hossen — Founder & CEO, Synvora IT" />
+</div>
+
+<h1 align="center">Hi 👋, I'm Md Esrafil Hossen</h1>
+
+<div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF007F&center=true&vCenter=true&width=600&lines=Founder+%26+CEO%2C+Synvora+IT;Cybersecurity+Specialist;Ethical+Hacker+%7C+Penetration+Tester;Building+Secure+Digital+Products)](https://git.io/typing-svg)
 
@@ -8,7 +14,9 @@
 ![WEB DEVELOPMENT](https://img.shields.io/badge/-WEB%20DEVELOPMENT-green?style=for-the-badge)
 ![FOUNDER & CEO](https://img.shields.io/badge/-FOUNDER%20%26%20CEO-orange?style=for-the-badge)
 
-## 💫 About Me
+</div>
+
+<h2 align="center">💫 About Me</h2>
 
 I'm the Founder & CEO of **Synvora IT**, a Dhaka-based software and cybersecurity company. I'm a cybersecurity specialist who loves finding vulnerabilities — and building the secure products that fix them. From penetration testing to booking systems, I help businesses grow safely online.
 
@@ -43,18 +51,28 @@ I'm the Founder & CEO of **Synvora IT**, a Dhaka-based software and cybersecurit
 
 > "Building secure digital products for businesses worldwide."
 
-## 🐍 My Contributions 🐍
+<h2 align="center">🐍 My Contributions 🐍</h2>
+
+<div align="center">
 
 ![Snake](https://github.com/Esrafil1999/Esrafil1999/blob/output/github-contribution-grid-snake.gif)
 
-## 🌐 Connect with Me
+</div>
+
+<h2 align="center">🌐 Connect with Me</h2>
+
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-esrafil-hossen-987123654bd/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@synvorait.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/synvorait/)
 [![Website](https://img.shields.io/badge/Website-synvorait.com-00A5B5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://synvorait.com)
 
-## 💻 Languages & Tools
+</div>
+
+<h2 align="center">💻 Languages & Tools</h2>
+
+<div align="center">
 
 ### 🔐 Cybersecurity Tools
 
@@ -86,21 +104,29 @@ Docker for security labs & testing; Git & GitHub for version control.
 
 ![Skills](https://skillicons.dev/icons?i=vscode,linux,raspberrypi)
 
-## 🚀 Live Demos
+</div>
+
+<h2 align="center">🚀 Live Demos</h2>
 
 - [Plan My Trip — Tour Booking Demo](https://esrafil1999.github.io/plan-my-trip-booking-demo/) — tour packages with prices, direct online booking, advance payment
 - [Restaurant Management Software Demo](https://esrafil1999.github.io/restaurant-management-software-demo/) — offline POS billing, warehouse & stock, supplier ledger, analytics & P&L
 - [Resort Booking Demo](https://esrafil1999.github.io/balishira-booking-demo/) — room selection, dates, guests, WhatsApp confirmation
 - [SYNVORA OS](https://github.com/Esrafil1999/synvora-os) — all-in-one business & social commerce platform (Next.js + Django)
 
-## 📊 GitHub Stats
+<h2 align="center">📊 GitHub Stats</h2>
+
+<div align="center">
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Esrafil1999&theme=radical)
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=Esrafil1999&theme=radical&hide_border=true&include_all_commits=true&count_private=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Esrafil1999&theme=radical&hide_border=true&layout=compact)
 
-## 🏆 GitHub Trophies
+</div>
+
+<h2 align="center">🏆 GitHub Trophies</h2>
+
+<div align="center">
 
 ![Trophies](https://github-profile-trophy.vercel.app/?username=Esrafil1999&theme=radical&no-frame=true&no-bg=false&margin-w=4)
 
@@ -110,3 +136,5 @@ Docker for security labs & testing; Git & GitHub for version control.
 ### ✨ Thanks for visiting! ✨
 
 ![Counter](https://profile-counter.glitch.me/Esrafil1999/count.svg)
+
+</div>
