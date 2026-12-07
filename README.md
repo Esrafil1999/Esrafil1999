@@ -2,11 +2,9 @@
   <img src="cyber-banner.png" alt="Md Esrafil Hossen — Founder & CEO, Synvora IT" />
 </div>
 
-<h1 align="center">Hi 👋, I'm Md Esrafil Hossen</h1>
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF007F&center=true&vCenter=true&width=600&lines=Founder+%26+CEO%2C+Synvora+IT;Cybersecurity+Specialist;Ethical+Hacker+%7C+Penetration+Tester;Building+Secure+Digital+Products)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF007F&center=true&vCenter=true&width=600&lines=Founder+%26+CEO%2C+Synvora+IT;Cybersecurity+Professional;Ethical+Hacker+%7C+Penetration+Tester;Building+Secure+Digital+Products)](https://git.io/typing-svg)
 
 ![CYBERSECURITY](https://img.shields.io/badge/-CYBERSECURITY-blue?style=for-the-badge)
 ![ETHICAL HACKING](https://img.shields.io/badge/-ETHICAL%20HACKING-red?style=for-the-badge)
@@ -18,7 +16,7 @@
 
 <h2 align="center">💫 About Me</h2>
 
-I'm the Founder & CEO of **Synvora IT**, a Dhaka-based software and cybersecurity company. I'm a cybersecurity specialist who loves finding vulnerabilities — and building the secure products that fix them. From penetration testing to booking systems, I help businesses grow safely online.
+I'm the Founder & CEO of **Synvora IT**, a Dhaka-based software and cybersecurity company. I'm a cybersecurity professional who loves finding vulnerabilities — and building the secure products that fix them. From penetration testing to booking systems, I help businesses grow safely online.
 
 🔐 **Cybersecurity Professional** with experience in:
 
