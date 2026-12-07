@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&pause=1000&color=FF007F&center=true&vCenter=true&width=760&lines=Hi%2C+I%27m+Md+Esrafil+Hossen;Founder+%26+CEO%2C+Synvora+IT;Cybersecurity+Professional;Ethical+Hacker+%26+Penetration+Tester;Building+Secure+Digital+Products)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&duration=10000&pause=2000&color=FF007F&center=true&vCenter=true&width=760&lines=Hi%2C+I%27m+Md+Esrafil+Hossen;Founder+%26+CEO%2C+Synvora+IT;Cybersecurity+Professional;Ethical+Hacker+%26+Penetration+Tester;Building+Secure+Digital+Products)](https://git.io/typing-svg)
 
 ![CYBERSECURITY](https://img.shields.io/badge/-CYBERSECURITY-blue?style=for-the-badge)
 ![ETHICAL HACKING](https://img.shields.io/badge/-ETHICAL%20HACKING-red?style=for-the-badge)
