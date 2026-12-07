@@ -119,22 +119,20 @@ Docker for security labs & testing; Git & GitHub for version control.
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Esrafil1999&theme=radical)
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Esrafil1999&theme=radical&hide_border=true&include_all_commits=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Esrafil1999&theme=radical&hide_border=true&layout=compact)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Esrafil1999&theme=radical)
+![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Esrafil1999&theme=radical)
+![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Esrafil1999&theme=radical)
+![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Esrafil1999&utcOffset=6&theme=radical)
 
 </div>
 
-<h2 align="center">🏆 GitHub Trophies</h2>
-
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Esrafil1999&theme=radical&no-frame=true&no-bg=false&margin-w=4)
-
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-![Streak](https://nirzak-streak-stats.vercel.app/?user=Esrafil1999&theme=radical&hide_border=true)
+![Streak](https://streak-stats.demolab.com/?user=Esrafil1999&theme=radical&hide_border=true)
 
 ### ✨ Thanks for visiting! ✨
 
-![Counter](https://profile-counter.glitch.me/Esrafil1999/count.svg)
+![Visitor Count](https://komarev.com/ghpvc/?username=Esrafil1999)
 
 </div>
